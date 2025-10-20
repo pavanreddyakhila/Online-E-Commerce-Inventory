@@ -1,0 +1,9 @@
+<form [formGroup]="checkoutForm" (ngSubmit)="submitOrder()">
+  <input formControlName="name" placeholder="Full Name" />
+  <input formControlName="address" placeholder="Address" />
+  <select formControlName="paymentMethod">
+    <option value="cash">Cash on Delivery</option>
+    <option value="card">Credit/Debit Card</option>
+  </select>
+  <button type="submit">Place Order</button>
+</form>
